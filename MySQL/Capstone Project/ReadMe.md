@@ -1,10 +1,15 @@
+## Business Objective
+
+Build a centralized, automated MySQL database (`db_lifeinsurace`) to manage life insurance policyholders, policies, and claims—standardizing risk classification, accelerating low-value claim approvals, flagging expiring policies and slow claim turnarounds, and supporting retention decisions such as senior premium discounts.
+
 ## Key Takeaways
 
-1. **Well-Structured Schema:** The database follows a normalized structure, ensuring clear relationships between policyholders, policies, and claims.
-2. **Use of Stored Procedures & Functions:** Functions and procedures automate business logic, such as policy expiry checks, premium discounts, and claim approvals.
-3. **Efficient Data Retrieval:** The use of subqueries, CTEs (Common Table Expressions), and joins ensures optimized querying.
-4. **Risk & Policy Categorization:** The stored procedures and functions categorize policy types, risk levels, and age groups, helping with decision-making.
-5. **Claim Processing & Approval Logic:** The logic to determine claim approval rates and processing speed enhances transparency in claim handling.
+1. **Clear Business Alignment:** Translates underwriting, retention, renewal, and claims-SLA goals directly into database-enforced rules and repeatable queries.
+2. **Well-Structured Schema:** The database follows a normalized structure, ensuring clear relationships between policyholders, policies, and claims.
+3. **Use of Stored Procedures & Functions:** Functions and procedures automate business logic, such as policy expiry checks, premium discounts, and claim approvals.
+4. **Efficient Data Retrieval:** The use of subqueries, CTEs (Common Table Expressions), and joins ensures optimized querying.
+5. **Risk & Policy Categorization:** The stored procedures and functions categorize policy types, risk levels, and age groups, helping with decision-making.
+6. **Claim Processing & Approval Logic:** The logic to determine claim approval rates and processing speed enhances transparency in claim handling.
 
 ## Insights
 
